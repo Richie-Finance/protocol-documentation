@@ -19,8 +19,8 @@ Verified protocol addresses and links are below. All contracts will be deployed 
 | Treasury Contract | PulseChain | [0x2F2824f3BD866228A7bBe25ee7FB2Ef7Ed6EbeD9](<https://repo.sourcify.dev/369/0x2F2824f3BD866228A7bBe25ee7FB2Ef7Ed6EbeD9>) |
 | CASH/PDAI oracle | PulseChain | [0x3C8E5547c7d53B1ab163F2e04BBC6fb60BBE1fE4](<https://repo.sourcify.dev/369/0x3C8E5547c7d53B1ab163F2e04BBC6fb60BBE1fE4>)  |
 | Redemption Contract | PulseChain | [0xBE8D53384B4017D20399630833F4458678f2c806](<https://repo.sourcify.dev/369/0xBE8D53384B4017D20399630833F4458678f2c806>) |
-| Treasury wallet | PulseChain | 0x1EA35487AE62322F61f4C0F639a598d9eEB2F340 |
-| Treasury rebates markets | PulseChain | Pending confirmation |
+| Treasury wallet | PulseChain | 0xf9Bae01d6EfBd350EC685Ba8e628b078ab0F9A24 |
+| Treasury rebates markets | PulseChain | [0xB0ff5EdbE8f0380f56847De082292B9aec3fE18c](<https://repo.sourcify.dev/369/0xB0ff5EdbE8f0380f56847De082292B9aec3fE18c>) |
 
 ## Security Audits
 ![Audits](../media/audits.png)

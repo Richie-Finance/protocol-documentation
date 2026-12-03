@@ -33,6 +33,10 @@
 * [Staking RICH](guides/staking-rich.md)
 * [Best strategies](guides/strategies.md)
 
+## Games and experiments
+
+* [Hodler King](games/hodler-king.md)
+
 ## Protocol information
 
 * [Parameters and fees](information/parameters-and-fees.md)

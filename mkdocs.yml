@@ -61,6 +61,8 @@ nav:
       - Claiming rewards: guides/claiming-rewards.md
       - Staking RICH: guides/staking-rich.md
       - Yield Strategy Guide: guides/strategies.md
+  - Games and experiments:
+      - Hodler King: games/hodler-king.md
   - Protocol information:
       - Parameters and fees: information/parameters-and-fees.md
       - Contracts and official links: information/contracts-and-official-links.md

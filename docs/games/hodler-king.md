@@ -49,3 +49,12 @@ Participants can commit units to the active cooperative round. Committed units l
 4. Keep enough of the underlying asset for fees and gas, and only use an amount you can afford to lose.
 
 Hodler King is experimental game infrastructure. Its rules and outcomes depend on the deployed contract, its configuration, the actions of other players, liquidity, and the underlying asset's price.
+
+## Official contracts
+
+The current official contracts are deployed on PulseChain mainnet (chain ID `369`).
+
+| Contract | Asset | Address | Verified source |
+| --- | --- | --- | --- |
+| Hodler King Factory | — | `0x1F9e71B032EFb04B10bbDF25A1615bc20Ec8b53B` | [View on Sourcify](https://repo.sourcify.dev/369/0x1F9e71B032EFb04B10bbDF25A1615bc20Ec8b53B) |
+| Hodler King Game | (Every game uses this contract code) | `0x597EF4e7531a86cfe64024AFfFF1070be5e9F45e` | [View on Sourcify](https://repo.sourcify.dev/369/0x597EF4e7531a86cfe64024AFfFF1070be5e9F45e) |

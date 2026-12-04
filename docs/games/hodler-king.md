@@ -54,14 +54,16 @@ Hodler King is experimental game infrastructure. Its rules and outcomes depend o
 
 Below are the current game configs, these settings can't be changed once a game is deployed. However new games can be deployed with different settings.
 
-| --- | --- |
-| Defense Window | 1 Day |
-| Co-op Round Time | 6 Hours  |
-| Exit Fee | 10% |
-| Attack Fee | 1% |
-| Attack % Seized | 10% of the attacked total stake |
-| Min Deposit Required to Defend | 5% |
-| Min Sell Required to Defend | 20% |
+| Game Setting | Value | Description |
+|---|---:|---|
+| Defense Window | 1 day | Time before an undefended position becomes attackable. |
+| Co-op Round Time | 6 hours | Time before a cooperative redemption round can be executed. |
+| Exit Fee | 10% | Deducted from redemption payouts. |
+| Attack Stake Seized | Up to 10% | Up to 10% of the victim’s stake, capped by the attacker’s position size. |
+| Forced Redemption | 40% | Percentage of the victim’s original position force-sold during an attack. |
+| Minimum Deposit to Defend | 5% | Minimum purchase relative to the existing position required to reset the defense timer. |
+| Minimum Sell to Defend | 20% | Minimum redemption relative to the original position required to reset the defense timer. |
+| Smallest Position | 10HK | Any attack of a position of 10HK or less is automatically forced out |
 
 ## Official contracts
 

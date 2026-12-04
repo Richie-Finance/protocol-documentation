@@ -50,6 +50,19 @@ Participants can commit units to the active cooperative round. Committed units l
 
 Hodler King is experimental game infrastructure. Its rules and outcomes depend on the deployed contract, its configuration, the actions of other players, liquidity, and the underlying asset's price.
 
+## Game Configs
+
+Below are the current game configs, these settings can't be changed once a game is deployed. However new games can be deployed with different settings.
+
+| --- | --- |
+| Defense Window | 1 Day |
+| Co-op Round Time | 6 Hours  |
+| Exit Fee | 10% |
+| Attack Fee | 1% |
+| Attack % Seized | 10% of the attacked total stake |
+| Min Deposit Required to Defend | 5% |
+| Min Sell Required to Defend | 20% |
+
 ## Official contracts
 
 The current official contracts are deployed on PulseChain mainnet (chain ID `369`).

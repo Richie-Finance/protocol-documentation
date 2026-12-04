@@ -72,4 +72,4 @@ The current official contracts are deployed on PulseChain mainnet (chain ID `369
 | Contract | Asset | Address | Verified source |
 | --- | --- | --- | --- |
 | Hodler King Factory | — | `0x1F9e71B032EFb04B10bbDF25A1615bc20Ec8b53B` | [View on Sourcify](https://repo.sourcify.dev/369/0x1F9e71B032EFb04B10bbDF25A1615bc20Ec8b53B) |
-| Hodler King Game | (Every game uses this contract code) | `0x597EF4e7531a86cfe64024AFfFF1070be5e9F45e` | [View on Sourcify](https://repo.sourcify.dev/369/0x597EF4e7531a86cfe64024AFfFF1070be5e9F45e) |
+| Hodler King Game | (Every game uses this contract code) | `0x6B4a232FD3b6a8204dDF8fBa2eE51e85224Dee3B` | [View on Sourcify](https://repo.sourcify.dev/369/0x6B4a232FD3b6a8204dDF8fBa2eE51e85224Dee3B) |

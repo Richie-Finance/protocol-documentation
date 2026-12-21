@@ -35,6 +35,7 @@
 
 ## Games and experiments
 
+* [The Captain’s Locker](games/captains-locker.md)
 * [Hodler King](games/hodler-king.md)
 
 ## Protocol information

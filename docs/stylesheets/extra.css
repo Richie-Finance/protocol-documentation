@@ -77,3 +77,54 @@
   background: #020f1b;
   border-top: 1px solid rgba(224, 185, 95, 0.35);
 }
+
+.md-typeset .locker-example {
+  margin: 1.25em 0;
+  padding: 1.15em;
+  background: linear-gradient(120deg, #0d344e, #061d33);
+  border: 1px solid #876d3b;
+  border-radius: 0.6rem;
+  color: #c6d2dc;
+  font-variant-numeric: tabular-nums;
+}
+
+.locker-example label,
+.locker-example .locker-net,
+.locker-example .locker-amounts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6em;
+}
+
+.locker-example input {
+  width: 100%;
+  margin: 0.8em 0;
+  height: 1.5rem;
+  cursor: pointer;
+  accent-color: #e0b95f;
+}
+
+.locker-example b {
+  display: block;
+  color: #f6ead0;
+}
+
+.locker-example .locker-net {
+  border-top: 1px solid #466071;
+  padding-top: 0.8em;
+  margin-top: 1em;
+}
+
+.locker-example output,
+.locker-example strong {
+  color: #f3d58c;
+  font-size: 1.25em;
+  font-weight: 700;
+}
+
+.md-typeset a.locker-address {
+  overflow-wrap: anywhere;
+  font-family: var(--md-code-font-family);
+}

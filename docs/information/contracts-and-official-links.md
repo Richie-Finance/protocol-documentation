@@ -22,6 +22,19 @@ Verified protocol addresses and links are below. All contracts will be deployed 
 | Treasury wallet | PulseChain | 0xf9Bae01d6EfBd350EC685Ba8e628b078ab0F9A24 |
 | Treasury rebates markets | PulseChain | [0xB0ff5EdbE8f0380f56847De082292B9aec3fE18c](<https://repo.sourcify.dev/369/0xB0ff5EdbE8f0380f56847De082292B9aec3fE18c>) |
 
+## Captain’s Locker
+
+[How the two Lockers work](../games/captains-locker.md)
+
+| PulseChain contract | Explorer address |
+| --- | --- |
+| RICH Locker | [0xC2F15A94DB03338EbA8dEd871cCc3df761143D68](https://repo.sourcify.dev/369/0xC2F15A94DB03338EbA8dEd871cCc3df761143D68){.locker-address} |
+| RICH daily prize | [0x6202B641Fdf96137D5C4bAaDE56d5E768951cb91](https://repo.sourcify.dev/369/0x6202B641Fdf96137D5C4bAaDE56d5E768951cb91){.locker-address} |
+| CASH Locker | [0xf14cDBeB94E15C1ce9eF24e522ce8E4F79cA77E8](https://repo.sourcify.dev/369/0xf14cDBeB94E15C1ce9eF24e522ce8E4F79cA77E8){.locker-address} |
+| CASH daily prize | [0xB301BA76496979CDCd19F52a94A66D417D4Da48C](https://repo.sourcify.dev/369/0xB301BA76496979CDCd19F52a94A66D417D4Da48C){.locker-address} |
+
+Use the matching Locker for deposits and contributions. Use its daily prize contract to collect winnings.
+
 ## Security Audits
 ![Audits](../media/audits.png)
 

@@ -24,6 +24,9 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/locker-claim.js
+
 markdown_extensions:
   - admonition
   - attr_list
@@ -62,6 +65,7 @@ nav:
       - Staking RICH: guides/staking-rich.md
       - Yield Strategy Guide: guides/strategies.md
   - Games and experiments:
+      - The Captain’s Locker: games/captains-locker.md
       - Hodler King: games/hodler-king.md
   - Protocol information:
       - Parameters and fees: information/parameters-and-fees.md

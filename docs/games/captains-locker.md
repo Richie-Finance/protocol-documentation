@@ -1,15 +1,20 @@
 # The Captain’s Locker
 
-In the Captain’s Locker, you deposit **RICH** or **CASH** in exchange for shares. Over time shares are vested back to you. Deposits, claims and contributions to the pool change how many tokens each share is worth and overtime your shares will be able to claim more of the CASH or RICH in the pool.
+In the Captain’s Locker, you deposit **RICH** or **CASH** in exchange for shares. Over time shares are vested back to you with the potential to earn up to 300% your initial deposit back. Deposits, claims and contributions to the pool change how many tokens each share is worth and overtime your shares will be able to claim more of the CASH or RICH in the pool.
 
 Each Locker also has a daily prize for the **largest single deposit**.
 
 !!! warning "Draft · Deposits are irreversible"
-    **You cannot unstake or withdraw your original deposit.** Claiming uses up shares, and you may receive less than you put in. You can however also earn up to 4x your initial deposit if you stay in the pool long enough. Another player can close your position under the [closeout rule](#when-can-another-player-close-my-position).
+    **You cannot unstake or withdraw your original deposit.** Claiming uses up shares, and you may receive less than you put in. Your shares unlock over **30 days**. Over time, you can earn **up to 300% on your tracked cost** before your position becomes eligible for closeout. This potential gain is measured before fees and is never guaranteed. Another player can close your position under the [closeout rule](#when-can-another-player-close-my-position).
 
 ## Choose a Locker
 
 Both Lockers have the same opening time on PulseChain, **21 December 2026 at 22:00 UTC**. Each uses its own token for deposits, claims and prizes.
+
+<figure markdown="span">
+  [![The RICH Locker before launch, with the RICH and CASH selectors, deposit form, position and daily prize.](../assets/captains-locker/locker-overview.png){ width="1270" height="1089" loading="lazy" decoding="async" }](../assets/captains-locker/locker-overview.png "Open the Locker screenshot at full size"){ target="_blank" rel="noopener" }
+  <figcaption>The RICH Locker before launch. The countdown and balances are a snapshot. In the current app, use <strong>Connect</strong> in the site navigation.</figcaption>
+</figure>
 
 | Contract | PulseChain address |
 | --- | --- |
@@ -30,6 +35,11 @@ Two schedules matter when you enter.
 ## Where your deposit goes
 
 Here’s what happens to **100 RICH**. The CASH Locker uses the same percentages.
+
+<figure markdown="span">
+  [![Of 100 RICH, 90 buys shares, 5 boosts the pool, 1.5 funds the daily prize, 1.5 goes to the referral allocation, and 1 each goes to the treasury and partner.](../assets/captains-locker/deposit-split.png){ width="1672" height="941" loading="lazy" decoding="async" }](../assets/captains-locker/deposit-split.png "Open the deposit breakdown at full size"){ target="_blank" rel="noopener" }
+  <figcaption>The percentages use the full 100 RICH deposit. The same split applies to CASH.</figcaption>
+</figure>
 
 | Destination | Share | Amount | What it does |
 | --- | ---: | ---: | --- |
@@ -76,6 +86,11 @@ Suppose someone contributes **30,000 CASH over 30 active days**. The pool’s ba
 ## Claim, wait or compound?
 
 Shares become available continuously. Halfway through a fresh release period, half of the scheduled shares are available if you haven't taken another action.
+
+<figure markdown="span">
+  [![For a fresh position of 90 shares, zero are unlocked at deposit, 45 after 15 days and all 90 after 30 days.](../assets/captains-locker/share-unlocks.png){ width="1672" height="941" loading="lazy" decoding="async" }](../assets/captains-locker/share-unlocks.png "Open the share release timeline at full size"){ target="_blank" rel="noopener" }
+  <figcaption>This example assumes you wait without claiming, compounding or depositing again. The token value of each share can change.</figcaption>
+</figure>
 
 | Action | What you receive now | What happens next |
 | --- | --- | --- |
@@ -132,6 +147,8 @@ Anyone can also call `settle()` after the deadline. The next deposit settles an 
 Another player who holds shares in the same Locker can close your entire position when its gross value **exceeds four times the tracked cost of your remaining shares**. At exactly four times, there is no excess and no closeout. You cannot close your own position this way.
 
 Your tracked cost starts with the 90% of your deposit used to buy shares. A claim reduces the tracked amounts in proportion to the shares redeemed. Compounding adds the available shares and their current value to a separate record used to calculate your average cost.
+
+For example, if you deposit **100 RICH**, **90 RICH** buys shares. With no further deposits, claims or compounding, a **300% gain** on those 90 RICH adds 270 RICH to their value. That puts the closeout threshold at **360 RICH**. If another player closes your position above that threshold, you receive **342 RICH** after the 5% fee, a gain of **242 RICH** on your original deposit.
 
 ### A closeout example
 
